@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Countryside Meadows</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat',sans-serif;
+scroll-behavior:smooth;
+}
+
+:root{
+--sunset:#ff7e5f;
+--gold:#f4b942;
+--cream:#fffaf2;
+--olive:#6b8e23;
+--dark:#2b2b2b;
+--white:#ffffff;
+}
+
+body{
+background:var(--cream);
+color:var(--dark);
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.9);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:34px;
+font-weight:800;
+color:var(--olive);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav a{
+text-decoration:none;
+color:var(--dark);
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80');
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:7rem;
+font-weight:800;
+line-height:.9;
+}
+
+.hero p{
+font-size:1.3rem;
+margin:25px 0 35px;
+}
+
+.hero-btn{
+padding:18px 45px;
+background:var(--gold);
+color:black;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+display:inline-block;
+}
+
+/* SECTION */
+
+section{
+padding:100px 8%;
+}
+
+.section-heading{
+text-align:center;
+font-size:4rem;
+font-weight:800;
+margin-bottom:70px;
+color:var(--olive);
+}
+
+/* FEATURE CARD */
+
+.feature-card{
+
+background:white;
+border-radius:40px;
+overflow:hidden;
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+margin-bottom:80px;
+
+display:grid;
+grid-template-columns:1fr 1fr;
+
+}
+
+.feature-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+min-height:500px;
+}
+
+.feature-content{
+padding:50px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.feature-content h2{
+font-size:3rem;
+margin-bottom:15px;
+color:var(--sunset);
+}
+
+.feature-content p{
+line-height:1.8;
+margin-bottom:25px;
+}
+
+.menu-list{
+background:#fffaf5;
+padding:25px;
+border-radius:20px;
+}
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px dashed #ddd;
+}
+
+.menu-item:last-child{
+border:none;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.section-heading{
+font-size:2.5rem;
+}
+
+.feature-card{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🌻 Meadows
+</div>
+
+<ul>
+<li><a href="#pizza">Pizza</a></li>
+<li><a href="#pasta">Pasta</a></li>
+<li><a href="#wok">Wok</a></li>
+<li><a href="#mexican">Mexican</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>
+COUNTRYSIDE<br>
+MEADOWS
+</h1>
+
+<p>
+A Luxury Meadow Dining Experience
+</p>
+
+<a href="#pizza" class="hero-btn">
+Explore Menu
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="section-heading">
+🍕 Pizza Pavilion
+</h1>
+
+<div class="feature-card" id="pizza">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1400&q=80">
+
+<div class="feature-content">
+
+<h2>Wood Fired Collection</h2>
+
+<p>
+Handcrafted pizzas baked with premium ingredients and
+loaded with cheese.
+</p>
+
+<div class="menu-list">
+
+<div class="menu-item">
+<span>Margherita Pizza</span>
+<span>₹295</span>
+</div>
+
+<div class="menu-item">
+<span>Farm Fresh Pizza</span>
+<span>₹345</span>
+</div>
+
+<div class="menu-item">
+<span>Mexican Pizza</span>
+<span>₹375</span>
+</div>
+
+<div class="menu-item">
+<span>Paneer Pizza</span>
+<span>₹395</span>
+</div>
+
+<div class="menu-item">
+<span>Loaded Veg Pizza</span>
+<span>₹445</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="feature-card" id="pasta">
+
+<div class="feature-content">
+
+<h2>🍝 Pasta Studio</h2>
+
+<p>
+Creamy, rich and authentic Italian inspired pasta creations.
+</p>
+
+<div class="menu-list">
+
+<div class="menu-item">
+<span>White Sauce Pasta</span>
+<span>₹295</span>
+</div>
+
+<div class="menu-item">
+<span>Red Sauce Pasta</span>
+<span>₹285</span>
+</div>
+
+<div class="menu-item">
+<span>Pink Sauce Pasta</span>
+<span>₹315</span>
+</div>
+
+<div class="menu-item">
+<span>Alfredo Pasta</span>
+<span>₹335</span>
+</div>
+
+<div class="menu-item">
+<span>Cheese Loaded Pasta</span>
+<span>₹365</span>
+</div>
+
+</div>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=1400&q=80">
+
+</div>
+
+<div class="feature-card" id="wok">
+
+<img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1400&q=80">
+
+<div class="feature-content">
+
+<h2>🍜 Wok Market</h2>
+
+<p>
+Asian favourites featuring noodles, rice and signature wok dishes.
+</p>
+
+<div class="menu-list">
+
+<div class="menu-item">
+<span>Veg Hakka Noodles</span>
+<span>₹255</span>
+</div>
+
+<div class="menu-item">
+<span>Schezwan Noodles</span>
+<span>₹275</span>
+</div>
+
+<div class="menu-item">
+<span>Veg Manchurian</span>
+<span>₹285</span>
+</div>
+
+<div class="menu-item">
+<span>Chilli Paneer</span>
+<span>₹295</span>
+</div>
+
+<div class="menu-item">
+<span>Fried Rice</span>
+<span>₹265</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- NEW B STARTS HERE -->
+<h1 class="section-heading">
+🌮 Global Flavours
+</h1>
+
+<div class="feature-card" id="mexican">
+
+<div class="feature-content">
+
+<h2>🌮 Fiesta Fields</h2>
+
+<p>
+Bold Mexican flavours packed with fresh ingredients,
+cheese, salsa and handcrafted seasonings.
+</p>
+
+<div class="menu-list">
+
+<div class="menu-item">
+<span>Classic Nachos</span>
+<span>₹295</span>
+</div>
+
+<div class="menu-item">
+<span>Loaded Nachos</span>
+<span>₹345</span>
+</div>
+
+<div class="menu-item">
+<span>Veg Tacos</span>
+<span>₹325</span>
+</div>
+
+<div class="menu-item">
+<span>Quesadilla</span>
+<span>₹375</span>
+</div>
+
+<div class="menu-item">
+<span>Burrito Bowl</span>
+<span>₹395</span>
+</div>
+
+</div>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=1400&q=80">
+
+</div>
+
+<div class="feature-card">
+
+<img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1400&q=80">
+
+<div class="feature-content">
+
+<h2>🥘 Farmhouse Kitchen</h2>
+
+<p>
+Traditional countryside recipes, rich curries and
+authentic Indian comfort food.
+</p>
+
+<div class="menu-list">
+
+<div class="menu-item">
+<span>Paneer Butter Masala</span>
+<span>₹365</span>
+</div>
+
+<div class="menu-item">
+<span>Kadai Paneer</span>
+<span>₹355</span>
+</div>
+
+<div class="menu-item">
+<span>Malai Kofta</span>
+<span>₹385</span>
+</div>
+
+<div class="menu-item">
+<span>Dal Tadka</span>
+<span>₹245</span>
+</div>
+
+<div class="menu-item">
+<span>Palak Paneer</span>
+<span>₹345</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-content">
+
+<h2>🍰 Sweet Meadow</h2>
+
+<p>
+Handcrafted desserts and sweet delights made for
+the perfect ending to your meal.
+</p>
+
+<div class="menu-list">
+
+<div class="menu-item">
+<span>Chocolate Brownie</span>
+<span>₹245</span>
+</div>
+
+<div class="menu-item">
+<span>Sizzling Brownie</span>
+<span>₹295</span>
+</div>
+
+<div class="menu-item">
+<span>Chocolate Lava Cake</span>
+<span>₹275</span>
+</div>
+
+<div class="menu-item">
+<span>Blueberry Cheesecake</span>
+<span>₹325</span>
+</div>
+
+<div class="menu-item">
+<span>Belgian Waffle</span>
+<span>₹345</span>
+</div>
+
+</div>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=1400&q=80">
+
+</div>
+
+<div class="feature-card">
+
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1400&q=80">
+
+<div class="feature-content">
+
+<h2>🍹 Sunset Mocktail Lounge</h2>
+
+<p>
+Refreshing mocktails and fruit coolers inspired
+by colourful sunset evenings.
+</p>
+
+<div class="menu-list">
+
+<div class="menu-item">
+<span>Virgin Mojito</span>
+<span>₹195</span>
+</div>
+
+<div class="menu-item">
+<span>Blue Lagoon</span>
+<span>₹225</span>
+</div>
+
+<div class="menu-item">
+<span>Green Apple Cooler</span>
+<span>₹215</span>
+</div>
+
+<div class="menu-item">
+<span>Watermelon Mojito</span>
+<span>₹225</span>
+</div>
+
+<div class="menu-item">
+<span>Kiwi Cooler</span>
+<span>₹245</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section style="
+padding:120px 8%;
+">
+
+<div style="
+background:linear-gradient(135deg,#ff7e5f,#f4b942);
+padding:90px;
+border-radius:40px;
+text-align:center;
+color:white;
+box-shadow:0 20px 50px rgba(0,0,0,.12);
+">
+
+<h1 style="
+font-size:4rem;
+margin-bottom:20px;
+font-weight:800;
+">
+
+📍 Visit Countryside Meadows
+
+</h1>
+
+<p style="
+font-size:1.2rem;
+line-height:2;
+">
+
+Kerwa Dam Road,<br>
+Near Sakshi Dhaba,<br>
+National Law Institute University,<br>
+Bhopal, Madhya Pradesh 462044
+
+</p>
+
+<br>
+
+<h2>
+📞 +91 62643 93007
+</h2>
+
+<br>
+
+<a href="https://wa.me/916264393007"
+style="
+display:inline-block;
+padding:18px 45px;
+background:white;
+color:#222;
+font-weight:700;
+text-decoration:none;
+border-radius:50px;
+">
+
+Reserve Your Table
+
+</a>
+
+</div>
+
+</section>
+
+<footer style="
+background:#222;
+color:white;
+text-align:center;
+padding:50px;
+">
+
+<h2 style="
+font-size:2.5rem;
+margin-bottom:10px;
+">
+
+🌻 Countryside Meadows
+
+</h2>
+
+<p>
+Luxury Dining • Nature • Great Food
+</p>
+
+</footer>
+
+<a href="https://wa.me/916264393007"
+target="_blank"
+style="
+position:fixed;
+bottom:25px;
+right:25px;
+width:75px;
+height:75px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:35px;
+text-decoration:none;
+color:white;
+box-shadow:0 0 25px #25D366;
+z-index:9999;
+">
+
+💬
+
+</a>
+
+</body>
+</html>
